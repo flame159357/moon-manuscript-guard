@@ -1,28 +1,11 @@
 // Generated file, DON'T EDIT IT
-package "flame159357/moon_manuscript_guard"
-
-import {
-  "moonbitlang/core/debug",
-}
+package "flame159357/moon_manuscript_guard/cmd/main"
 
 // Values
-pub fn check(String, Array[String], Array[String]) -> Array[Issue]
-
-pub fn edit_distance(Array[Char], Array[Char]) -> Int32
-
-pub fn report_json(Array[Issue]) -> String
-
-pub fn report_markdown(Array[Issue]) -> String
 
 // Errors
 
 // Types and methods
-#derive(@debug.Debug)
-pub struct Issue {
-  kind : String
-  line : Int32
-  message : String
-}
 
 // Type aliases
 

@@ -1,1 +1,5 @@
+import {
+  "flame159357/moon_manuscript_guard" @guard,
+}
 
+pkgtype(kind: "executable")
